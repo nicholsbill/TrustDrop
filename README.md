@@ -190,3 +190,5 @@ AGPL-3.0 — see [LICENSE](LICENSE) for details.
 <p align="center">
   Built with privacy in mind. Your secrets are yours alone.
 </p>
+
+<!-- Test PR for Strix review integration; no functional change. -->
