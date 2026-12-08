@@ -16,6 +16,7 @@ import BlogPost from "@/pages/blog-post";
 import Admin from "@/pages/admin";
 import WidgetDemo from "@/pages/widget-demo";
 import TrustCenter from "@/pages/trust-center";
+import SharePreview from "@/pages/share-preview";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -34,6 +35,7 @@ function Router() {
       <Route path="/admin" component={Admin} />
       <Route path="/widget-demo" component={WidgetDemo} />
       <Route path="/trust" component={TrustCenter} />
+      <Route path="/share-preview" component={SharePreview} />
       <Route component={NotFound} />
     </Switch>
   );
